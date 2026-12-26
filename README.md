@@ -51,7 +51,7 @@ website is to learn new skills and enhance my previous skills
 1. Clone the repository
 
 ```bash
-git clone https://github.com/farazmughal74@gmail.com/tape-and-tag.git
+git clone https://github.com/Faraz74Mughal/tape-and-tag.git
 cd tape-and-tag
 ```
 
