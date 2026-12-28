@@ -82,7 +82,7 @@ it("quantity 0 karne se wo line remove ho jati hai", () => {
   }
   const cart1 = addItem([], shirtM);
   const cart2 = addItem(cart1, shirtL);
-  const cart3 = updateQty(cart2, 1, "M", "red", 0);
+  const cart3 = updateQty(cart2, 1, 0, "M", "red");
 
   expect(cart3.length).toBe(1);
   expect(cart3[0].size).toBe("L");
