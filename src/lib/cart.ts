@@ -52,13 +52,13 @@ export function updateQty(cart: CartItem[], productId: number, qty: number, size
 }
 
 
-export function getTotalPrice(cart: CartItem[]) {
+export function getTotalPrice(cart: CartItem[]): number {
     return cart.reduce((acc: number, curr: CartItem) => {
         return acc + (curr.price * curr.quantity)
     }, 0)
 }
 
-export function getTotalItems(cart: CartItem[]) {
+export function getTotalItems(cart: CartItem[]): number {
     return cart.reduce((acc, curr) => acc + curr.quantity, 0);
 }
 
